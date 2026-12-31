@@ -1,5 +1,11 @@
 # 충청남도 관광 체류특성 진단 및 시·군·구 유형화 분석 (2023~2025)
 
+[https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white]
+[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat&logo=pandas&logoColor=white]
+[https://img.shields.io/badge/Scikit--Learn-PCA%20%26%20K--Means-F7931E?style=flat&logo=scikit-learn&logoColor=white]
+[https://img.shields.io/badge/SciPy-Statistical%20Testing-8CAAE6?style=flat&logo=scipy&logoColor=white]
+[https://img.shields.io/badge/Matplotlib%20%26%20Seaborn-Visualization-11557C?style=flat]
+
 전국 시·도 대비 충청남도의 방문자 체류 포지션을 진단하고, 충남 16개 시·군·구의 3개년(2023~2025) 월별·연간 관광 데이터를 결합해 **PCA·K-Means 군집분석과 다변량·시계열 통계 검정**으로 지역별 맞춤형 체류·소비 전환 전략을 도출한 프로젝트입니다.
 
 ---
